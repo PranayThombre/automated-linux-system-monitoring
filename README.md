@@ -665,6 +665,6 @@ sudo logrotate -d /etc/logrotate.conf
 ```
 
 ---
-
+!(screenshots/08-automation-cron-job.png)
 
 If you find this project useful, consider giving the repository a star!
